@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Your device tree -->
+  <project path="device/oppo/cph1909" 
+           name="songd194/pe10oppoa5sdevicetree" 
+           remote="github" 
+           revision="main" />
+  
+  <!-- Your vendor blobs -->
+  <project path="vendor/oppo/cph1909" 
+           name="songd194/pe10vendoroppoa5s" 
+           remote="github" 
+           revision="main" />
+</manifest>
